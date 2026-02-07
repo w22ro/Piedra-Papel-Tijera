@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra, Papel o Tijera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Piedra, Papel o Tijera</h1>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-box">
+                <span id="player-score">0</span>
+                <p>Jugador</p>
+            </div>
+            <div class="score-box">
+                <span id="computer-score">0</span>
+                <p>Computadora</p>
+            </div>
+        </section>
+
+        <section class="game-area">
+            <p class="instruction">Elige tu arma:</p>
+            <div class="options">
+                <button class="option-btn" data-choice="rock">Piedra</button>
+                <button class="option-btn" data-choice="paper">Papel</button>
+                <button class="option-btn" data-choice="scissors">Tijera</button>
+            </div>
+        </section>
+
+        <section class="results">
+            <p id="result-text">¡Empieza el juego!</p>
+            <p id="choice-display"></p>
+        </section>
+
+        <section class="controls">
+            <button id="reset-btn">Reiniciar Juego</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
